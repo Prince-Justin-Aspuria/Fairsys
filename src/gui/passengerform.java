@@ -200,7 +200,6 @@ public class passengerform extends javax.swing.JPanel {
         txtpassname.setHorizontalAlignment(javax.swing.JTextField.CENTER);
         txtpassname.setText("PASSENGER");
         txtpassname.setBorder(null);
-        txtpassname.addActionListener(this::txtpassnameActionPerformed);
 
         btnremove.setText("trash1");
         btnremove.addActionListener(this::btnremoveActionPerformed);
@@ -217,11 +216,9 @@ public class passengerform extends javax.swing.JPanel {
 
         cmbpickup.setFont(new java.awt.Font("Verdana", 0, 14)); // NOI18N
         cmbpickup.setBorder(null);
-        cmbpickup.addActionListener(this::cmbpickupActionPerformed);
 
         cmbdropoff.setFont(new java.awt.Font("Verdana", 0, 14)); // NOI18N
         cmbdropoff.setBorder(null);
-        cmbdropoff.addActionListener(this::cmbdropoffActionPerformed);
 
         javax.swing.GroupLayout bgfromto1Layout = new javax.swing.GroupLayout(bgfromto1);
         bgfromto1.setLayout(bgfromto1Layout);
@@ -315,11 +312,6 @@ public class passengerform extends javax.swing.JPanel {
         return name;
     }
     
-    private void txtpassnameActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_txtpassnameActionPerformed
-        // TODO add your handling code here:
-        
-    }//GEN-LAST:event_txtpassnameActionPerformed
-
     private void btnremoveActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnremoveActionPerformed
         java.awt.Container parent = getParent();
 
@@ -329,14 +321,6 @@ public class passengerform extends javax.swing.JPanel {
             parent.repaint();
         }
     }//GEN-LAST:event_btnremoveActionPerformed
-
-    private void cmbpickupActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_cmbpickupActionPerformed
-        // TODO add your handling code here:
-    }//GEN-LAST:event_cmbpickupActionPerformed
-
-    private void cmbdropoffActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_cmbdropoffActionPerformed
-        // TODO add your handling code here:
-    }//GEN-LAST:event_cmbdropoffActionPerformed
 
     private void btndropoffarrowActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btndropoffarrowActionPerformed
         cmbdropoff.showPopup();

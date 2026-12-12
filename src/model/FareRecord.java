@@ -65,4 +65,3 @@ public class FareRecord {
         return additionalRate;
     }
 }
-

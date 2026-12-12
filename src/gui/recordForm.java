@@ -207,11 +207,7 @@ public class recordForm extends javax.swing.JPanel {
     }// </editor-fold>//GEN-END:initComponents
 
    
-    
-    private void btnremoveActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnremoveActionPerformed
-      
-    }//GEN-LAST:event_btnremoveActionPerformed
-    
+        
     
     
     private void trash1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_trash1ActionPerformed

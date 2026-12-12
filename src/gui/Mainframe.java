@@ -532,24 +532,7 @@ public class Mainframe extends javax.swing.JFrame {
         });
     }
     
-    private void displayPassengerRecords(){
-        java.awt.Component[] components = pnlpassengercont.getComponents();
-        for (java.awt.Component component : pnlpassengercont.getComponents()) {
-            if (component instanceof passengerform) {
-                passengerform passenger = (passengerform) component;
 
-                System.out.println("----------------------------");
-                System.out.println("Passenger: " + passenger.getPassengerName());
-                System.out.println("Pickup: " + passenger.getPickUp());
-                System.out.println("Dropoff: " + passenger.getDropOff());
-                System.out.println("Distance: " + passenger.getDistance() + " KM");
-                System.out.println("Fare: " + passenger.getFare() + " PESOS");
-                System.out.println("----------------------------");
-            }
-        }
-    }
-    
-    
     private void addPassenger() {
 
         passengerform newPassenger = new passengerform();
