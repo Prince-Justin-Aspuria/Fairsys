@@ -5,6 +5,7 @@
 package gui;
 
 import fairsys1.fareCalcu;
+import fairsys1.location;
 import fairsys1.locmanager;
 
 /**
@@ -12,7 +13,7 @@ import fairsys1.locmanager;
  * @author justi
  */
 public class passengerform extends javax.swing.JPanel {
-
+    private final locmanager locManager = new locmanager();
     /**
      * Creates new form passengerform
      */
@@ -29,20 +30,11 @@ public class passengerform extends javax.swing.JPanel {
         txtpassname.setOpaque(false);
         txtpassname.setBackground(new java.awt.Color(0, 0, 0, 0));
 
-        String[] locations = {
-            "Imus",
-            "Bacoor",
-            "Kawit",
-            "Noveleta",
-            "Rosario",
-            "General Trias",
-            "Tanza",
-            "Naic"
-        };
+        location[] locations = locManager.getLocStrings();
 
-        for (String location : locations) {
-            cmbdropoff.addItem(location);
-            cmbpickup.addItem(location);
+        for (location loc : locations) {
+            cmbdropoff.addItem(loc.getname());
+            cmbpickup.addItem(loc.getname());
         }
 
         cmbdropoff.setSelectedIndex(-1);

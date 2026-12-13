@@ -22,6 +22,11 @@ public class locmanager {
         locations[6] = new location("Tanza", 7, 44);
         locations[7] = new location("Naic", 8, 58.4);
     }
+    
+    public location[] getLocStrings(){
+        return locations;
+    }
+    
     public double getDistance(int from, int to) {
         if (from < 1 || from > 8 || to < 1 || to > 8) {
             throw new IllegalArgumentException("Invalid location number.");

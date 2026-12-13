@@ -19,6 +19,7 @@ public class Mainframe extends javax.swing.JFrame {
     
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(Mainframe.class.getName());
     private final fareHistoryDAO fareDAO = new fareHistoryDAO();
+    private final locmanager locManager = new locmanager();
     /**
      * Creates new form
      */
@@ -35,20 +36,11 @@ public class Mainframe extends javax.swing.JFrame {
         cmbSetT.addActionListener(e -> updateFrom());
         hideAndStyleComboBox(cmbSetT);
         hideAndStyleComboBox(cmbSetTo);
-        String[] locations = {
-            "Imus",
-            "Bacoor",
-            "Kawit",
-            "Noveleta",
-            "Rosario",
-            "General Trias",
-            "Tanza",
-            "Naic"
-        };
+        location[] locations = locManager.getLocStrings();
 
-        for (String location : locations) {
-            cmbSetTo.addItem(location);
-            cmbSetT.addItem(location);
+        for (location loc : locations) {
+            cmbSetTo.addItem(loc.getname());
+            cmbSetT.addItem(loc.getname());
         }
         
         cmbSetTo.setSelectedIndex(-1);
