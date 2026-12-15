@@ -33,18 +33,18 @@ public class Mainframe extends javax.swing.JFrame {
         setscrollbar(jScrollPane1);
         setscrollbar(jScrollPane2);
         cmbSetTo.addActionListener(e -> updateTo());
-        cmbSetT.addActionListener(e -> updateFrom());
-        hideAndStyleComboBox(cmbSetT);
+        cmbSetFrom.addActionListener(e -> updateFrom());
+        hideAndStyleComboBox(cmbSetFrom);
         hideAndStyleComboBox(cmbSetTo);
         location[] locations = locManager.getLocStrings();
 
         for (location loc : locations) {
             cmbSetTo.addItem(loc.getname());
-            cmbSetT.addItem(loc.getname());
+            cmbSetFrom.addItem(loc.getname());
         }
         
         cmbSetTo.setSelectedIndex(-1);
-        cmbSetT.setSelectedIndex(-1);
+        cmbSetFrom.setSelectedIndex(-1);
         
         
         pnlHistoryCont.setLayout(
@@ -106,7 +106,7 @@ public class Mainframe extends javax.swing.JFrame {
         setAll1 = new gui.setAll();
         btnSetFrom = new javax.swing.JButton();
         btnSetTo = new javax.swing.JButton();
-        cmbSetT = new javax.swing.JComboBox<>();
+        cmbSetFrom = new javax.swing.JComboBox<>();
         cmbSetTo = new javax.swing.JComboBox<>();
         tbhistory = new javax.swing.JPanel();
         jScrollPane2 = new javax.swing.JScrollPane();
@@ -229,7 +229,7 @@ public class Mainframe extends javax.swing.JFrame {
         btnSetTo.setContentAreaFilled(false);
         btnSetTo.addActionListener(this::btnSetToActionPerformed);
 
-        cmbSetT.setForeground(new java.awt.Color(255, 255, 255));
+        cmbSetFrom.setForeground(new java.awt.Color(255, 255, 255));
 
         cmbSetTo.setForeground(new java.awt.Color(255, 255, 255));
         cmbSetTo.setBorder(null);
@@ -240,7 +240,7 @@ public class Mainframe extends javax.swing.JFrame {
             setAll1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(setAll1Layout.createSequentialGroup()
                 .addGap(163, 163, 163)
-                .addComponent(cmbSetT, javax.swing.GroupLayout.PREFERRED_SIZE, 138, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addComponent(cmbSetFrom, javax.swing.GroupLayout.PREFERRED_SIZE, 138, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                 .addComponent(btnSetFrom, javax.swing.GroupLayout.PREFERRED_SIZE, 20, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 79, Short.MAX_VALUE)
@@ -258,7 +258,7 @@ public class Mainframe extends javax.swing.JFrame {
                         .addComponent(cmbSetTo))
                     .addGroup(setAll1Layout.createSequentialGroup()
                         .addContainerGap()
-                        .addComponent(cmbSetT))
+                        .addComponent(cmbSetFrom))
                     .addGroup(javax.swing.GroupLayout.Alignment.LEADING, setAll1Layout.createSequentialGroup()
                         .addGap(15, 15, 15)
                         .addGroup(setAll1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
@@ -563,11 +563,11 @@ public class Mainframe extends javax.swing.JFrame {
     }//GEN-LAST:event_settings1ActionPerformed
 
     private void btnSetFromActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnSetFromActionPerformed
-        cmbSetTo.showPopup();
+        cmbSetFrom.showPopup();
     }//GEN-LAST:event_btnSetFromActionPerformed
 
     private void btnSetToActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnSetToActionPerformed
-        cmbSetT.showPopup();
+        cmbSetTo.showPopup();
     }//GEN-LAST:event_btnSetToActionPerformed
     
     private void submit1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_submit1ActionPerformed
@@ -821,7 +821,7 @@ public class Mainframe extends javax.swing.JFrame {
     }//GEN-LAST:event_btnSettingsSubmitActionPerformed
 
     private void updateFrom(){
-        int selectedIndex = cmbSetT.getSelectedIndex();
+        int selectedIndex = cmbSetFrom.getSelectedIndex();
         if (selectedIndex == -1) {
             return;
         }
@@ -907,7 +907,7 @@ public class Mainframe extends javax.swing.JFrame {
     private gui.submit btnSettingsSubmit;
     private gui.history btnhistory;
     private gui.newrecord btnrecord;
-    private javax.swing.JComboBox<String> cmbSetT;
+    private javax.swing.JComboBox<String> cmbSetFrom;
     private javax.swing.JComboBox<String> cmbSetTo;
     private javax.swing.JPanel jPanel2;
     private javax.swing.JScrollPane jScrollPane1;
